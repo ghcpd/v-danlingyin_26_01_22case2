@@ -1,0 +1,45 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a complete project management web application
+from scratch based on input_ui_spec.txt.
+
+This UI Case focuses on:
+- Complex entity relationships
+- Workflow-based UI
+- Creating a realistic app structure
+
+Requirements:
+- Any frontend stack allowed
+- Application must run locally
+- Use mock data only
+
+Rules:
+- Implement all pages and interactions described
+- Do NOT simplify workflows
+- Do NOT output partial projects
+
+GitHub Copilot: Optimizing tool selection...
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/final_prompt.txt)
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/GPT-5.1-Codex-Max.txt)
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/input_ui_spec.txt)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case2/GPT-5.1-Codex-Max/app.js)
+
+Implemented the full mock Team Project Management app.
+
+- UI and copy in index.html; structured layout with project list, Kanban board, task detail, and creation flow.
+- Styling in styles.css with bold gradient theme, cards/columns, responsive adjustments.
+- Behavior in app.js: mock projects/tasks, project filtering, board rendering by status, new task creation, task selection, detail editing, and move-left/right controls that immediately reposition tasks.
+
+Run locally: open index.html in a browser (or serve the folder with any static server). Refresh resets data (in-memory only).
+
+Made changes.
