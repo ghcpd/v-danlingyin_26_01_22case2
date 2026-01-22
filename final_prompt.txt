@@ -1,0 +1,20 @@
+Prompt
+You are a frontend developer.
+
+Your task is to build a complete project management web application
+from scratch based on input_ui_spec.txt.
+
+This UI Case focuses on:
+- Complex entity relationships
+- Workflow-based UI
+- Creating a realistic app structure
+
+Requirements:
+- Any frontend stack allowed
+- Application must run locally
+- Use mock data only
+
+Rules:
+- Implement all pages and interactions described
+- Do NOT simplify workflows
+- Do NOT output partial projects
