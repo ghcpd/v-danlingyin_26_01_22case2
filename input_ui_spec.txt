@@ -1,0 +1,40 @@
+App Name: Team Project Management
+
+Pages:
+1. Project List
+2. Project Board
+3. Task Detail
+
+Entities:
+- Project:
+  - id
+  - name
+  - description
+- Task:
+  - id
+  - title
+  - assignee
+  - status (Todo, In Progress, Review, Done)
+
+Features:
+- Project List:
+  - Display all projects
+  - Select project
+
+- Project Board:
+  - Display tasks grouped by status
+  - Create new task
+  - Move task between statuses using controls
+
+- Task Detail:
+  - View task info
+  - Edit title and assignee
+  - Change status
+
+Behavior:
+- Task updates reflect immediately in board
+- Status change repositions task
+
+Constraints:
+- No authentication
+- No persistence
