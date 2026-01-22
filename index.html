@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Project Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Team Project Management</p>
+      <h1>Plan projects, track work, keep flow</h1>
+      <p class="lede">Navigate projects, triage tasks, and steer work through Todo → In Progress → Review → Done. No auth, no persistence — pure mock data with instant feedback.</p>
+    </div>
+    <div class="header-hint">
+      <span class="dot"></span>
+      <p>Changes are in-memory only. Refresh resets the workspace.</p>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="panel projects-panel">
+      <div class="panel-heading">
+        <h2>Projects</h2>
+        <p class="hint">Pick a project to focus the board.</p>
+      </div>
+      <div id="project-list" class="project-list"></div>
+    </aside>
+
+    <main class="panel board-panel">
+      <div class="board-header">
+        <div>
+          <h2>Project Board</h2>
+          <p class="hint">Group tasks by status. Move work with controls or edit inside the detail panel.</p>
+        </div>
+        <div class="board-actions">
+          <button id="show-create" class="ghost">New task</button>
+        </div>
+      </div>
+
+      <form id="create-task" class="create-task hidden">
+        <div class="field">
+          <label for="title-input">Title</label>
+          <input id="title-input" name="title" placeholder="Create API contract" required>
+        </div>
+        <div class="field">
+          <label for="assignee-input">Assignee</label>
+          <input id="assignee-input" name="assignee" placeholder="Alex" required>
+        </div>
+        <div class="field inline">
+          <div>
+            <label for="status-input">Status</label>
+            <select id="status-input" name="status">
+              <option value="Todo">Todo</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Review">Review</option>
+              <option value="Done">Done</option>
+            </select>
+          </div>
+          <button type="submit" class="primary">Create task</button>
+          <button type="button" id="cancel-create" class="ghost">Cancel</button>
+        </div>
+      </form>
+
+      <section id="board" class="board-grid"></section>
+    </main>
+
+    <aside class="panel detail-panel" id="detail-panel">
+      <div class="panel-heading">
+        <h2>Task Detail</h2>
+        <p class="hint">Select a task to edit title, assignee, or status.</p>
+      </div>
+      <div id="detail-body" class="detail-body empty">
+        <p class="hint">No task selected. Choose a task from the board.</p>
+      </div>
+    </aside>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
